@@ -1,18 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendar Checker</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      background: linear-gradient(to right, #141e30, #243b55);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .card-box {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 20px;
+      padding: 40px;
+      background: white;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .title {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 25px;
+      color: #243b55;
+    }
+
+    #input {
+      height: 50px;
+      border-radius: 10px;
+    }
+
+    .btn-custom {
+      width: 100%;
+      height: 50px;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+  </style>
 </head>
+
 <body>
-    <div>
-        <input type="text" id="input" placeholder="Enter a month">
-    </div>
-    <div>
-        <button onclick="handleDays()">Check days</button>
+
+  <div class="card-box">
+    <h1 class="title">Month Days Checker</h1>
+
+    <div class="mb-4">
+      <input
+        type="text"
+        id="input"
+        class="form-control"
+        placeholder="Enter a month"
+      />
     </div>
 
-    <script src="../JS/calendar.js"></script>
+    <div>
+      <button
+        class="btn btn-primary btn-custom"
+        onclick="handleDays()"
+      >
+        Check Days
+      </button>
+    </div>
+  </div>
+
+  <script src="../JS/calendar.js"></script>
+
 </body>
 </html>
