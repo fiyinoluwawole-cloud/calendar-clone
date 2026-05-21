@@ -6,6 +6,11 @@ function handleSubmit() {
     let bio = Number(document.getElementById("bio").value);
     let chem = Number(document.getElementById("chem").value);
 
+    if (userName == "" || maths == "" || eng == "" || bio == "" || chem == "") {
+        alert("Please fill all fields");
+        return;
+    }
+
 
     let total = maths + eng + bio + chem;
 
@@ -14,15 +19,17 @@ function handleSubmit() {
     let grade = "";
 
     if (average >= 70) {
-        grade = "A";
+        grade = "A-Excellent 🌹✔❤😊";
     }else if (average >= 60) {
-        grade = "B";
+        grade = "B-Good still aim for A+ 😎👌";
     }else if (average >= 50) {
-        grade = "C";
+        grade = "C-Average,  keep trying, if not you will be like D, E and F 😂😎";
+    }else if (average >= 45) {
+        grade = "D-Poor, olodo ni ee, no diffence between you, E and F 👌😒😂";
     }else if (average >= 40) {
-        grade = "D";
+        grade = "E-Poorer, dey go sunday school, no diffence between you and F 😢😒😂";
     }else {
-        grade = "F";
+        grade = "F-Fail, oo ti e mo iwe rara, go learn mechanic 🤦‍♂️😂";
     }
 
     let result = document.getElementById("result");
