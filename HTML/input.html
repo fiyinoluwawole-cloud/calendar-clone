@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Login</h1>
+    <div>
+        <input type="text" id="username" placeholder="input your username">
+    </div>
+    <div>
+        <input type="password" placeholder="input your password" id="password">
+
+        <button id="btn" onclick="display()">show password</button>
+    </div>
+    <div>
+        <button onclick="check()">submit</button>
+    </div>
+
+    <script>
+
+    function display() {
+        let input = document.querySelector("input")
+        let btn = document.querySelector("button")
+        if (input.type === "password") {
+            input.type = "text";
+            btn.innerText = "hide password"
+        } else {
+            input.type = "password"
+            btn.innerText = "show password"
+        }  
+    }
+
+    function check () {
+        let username = document.getElementById("username").value;
+        let password = document.getElementById("password").value;
+
+        if (username !== "Ade" && password !== "123" ) {
+           alert("username and password not recognized") 
+        } else if (username !== "Ade") {
+            alert("username not recognized")
+        } else if (password !== "123") {
+            alert("password not recognized")
+        } else {
+            alert("processing")
+        } 
+    }
+    </script>
+</body>
+</html>

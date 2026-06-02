@@ -23,13 +23,13 @@ function handleSubmit() {
     }else if (average >= 60) {
         grade = "B-Good still aim for A+ 😎👌";
     }else if (average >= 50) {
-        grade = "C-Average,  keep trying, if not you will be like D, E and F 😂😎";
+        grade = "C-Average";
     }else if (average >= 45) {
-        grade = "D-Poor, olodo ni ee, no diffence between you, E and F 👌😒😂";
+        grade = "D-Poor";
     }else if (average >= 40) {
-        grade = "E-Poorer, dey go sunday school, no diffence between you and F 😢😒😂";
+        grade = "E-Poorer";
     }else {
-        grade = "F-Fail, oo ti e mo iwe rara, go learn mechanic 🤦‍♂️😂";
+        grade = "F-Fail";
     }
 
     let result = document.getElementById("result");
